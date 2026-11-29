@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+/* Token tema gelap tunggal sesuai PRD bagian 10. */
+@theme {
+  --color-latar: #0f1115;
+  --color-permukaan: #171a21;
+  --color-teks: #e6e8eb;
+  --color-aksen: #5b8def;
+  --color-profit: #34d399;
+  --color-rugi: #f87171;
+  --color-peringatan: #fbbf24;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-latar);
+    color: var(--color-teks);
+    /* Angka tabular agar digit sejajar pada kolom hasil. */
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* Tautan tab bersama untuk navigasi utama dan sub-tab. Penanda aktif memakai
+     garis tepi, teks tebal, dan warna, sehingga tidak bergantung pada warna saja. */
+  .tab-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0 solid transparent;
+    font-size: 0.875rem;
+    color: color-mix(in oklab, var(--color-teks) 70%, transparent);
+    transition: color 150ms;
+  }
+
+  .tab-link:hover {
+    color: var(--color-teks);
+  }
+
+  .tab-link.router-link-active {
+    border-color: var(--color-aksen);
+    color: var(--color-aksen);
+    font-weight: 600;
+  }
+}

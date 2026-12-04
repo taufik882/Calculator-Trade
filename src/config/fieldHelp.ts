@@ -149,4 +149,14 @@ export const fieldHelp: Record<string, FieldHelp> = {
     unit: 'USDT.',
     example: '50',
   },
+  bid: {
+    meaning: 'Harga beli tertinggi yang ada di order book, yaitu harga yang Anda terima bila menjual langsung.',
+    unit: 'Harga per koin dalam kuotasi terpilih.',
+    example: '0,95',
+  },
+  ask: {
+    meaning: 'Harga jual terendah yang ada di order book, yaitu harga yang Anda bayar bila membeli langsung.',
+    unit: 'Harga per koin dalam kuotasi terpilih.',
+    example: '1',
+  },
 }

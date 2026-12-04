@@ -41,7 +41,7 @@ export const routes: RouteRecordRaw[] = [
   {
     path: '/spread',
     name: 'spread',
-    component: PlaceholderPane,
+    component: () => import('@/views/SpreadView.vue'),
     meta: { title: 'Spread (Crypto)', phase: 'Fase 4', profileScope: 'crypto' },
   },
   {

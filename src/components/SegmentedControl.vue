@@ -11,7 +11,7 @@ defineEmits<{ 'update:modelValue': [value: T] }>()
 </script>
 
 <template>
-  <div role="radiogroup" :aria-label="label" class="inline-flex rounded-md border border-white/15 p-0.5">
+  <div role="radiogroup" :aria-label="label" class="inline-flex rounded-md border border-white/40 p-0.5">
     <button
       v-for="option in options"
       :key="option.value"

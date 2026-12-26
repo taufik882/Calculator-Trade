@@ -132,7 +132,7 @@ function removeTakeProfit(index: number) {
         <select
           :id="methodId"
           v-model="form.method"
-          class="mt-1 min-h-11 rounded-md border border-white/15 bg-latar px-3 text-base outline-none focus:border-aksen"
+          class="mt-1 min-h-11 rounded-md border border-white/40 bg-latar px-3 text-base outline-none focus:border-aksen"
         >
           <option v-for="option in SPOT_METHOD_OPTIONS" :key="option.value" :value="option.value">
             {{ option.label }}
@@ -211,7 +211,7 @@ function removeTakeProfit(index: number) {
           <button
             v-if="form.entries.length > 1"
             type="button"
-            class="min-h-11 shrink-0 rounded-md border border-white/15 px-3 text-sm hover:border-rugi hover:text-rugi"
+            class="min-h-11 shrink-0 rounded-md border border-white/40 px-3 text-sm hover:border-rugi hover:text-rugi"
             :aria-label="`Hapus Harga Entry ${index + 1}`"
             @click="removeEntry(index)"
           >
@@ -222,7 +222,7 @@ function removeTakeProfit(index: number) {
       <button
         v-if="form.entries.length < SPOT_MAX_LEVELS"
         type="button"
-        class="mt-3 min-h-11 rounded-md border border-white/15 px-4 text-sm hover:border-aksen hover:text-aksen"
+        class="mt-3 min-h-11 rounded-md border border-white/40 px-4 text-sm hover:border-aksen hover:text-aksen"
         @click="addEntry"
       >
         Tambah level entry
@@ -257,7 +257,7 @@ function removeTakeProfit(index: number) {
           <button
             v-if="form.takeProfits.length > 1"
             type="button"
-            class="min-h-11 shrink-0 rounded-md border border-white/15 px-3 text-sm hover:border-rugi hover:text-rugi"
+            class="min-h-11 shrink-0 rounded-md border border-white/40 px-3 text-sm hover:border-rugi hover:text-rugi"
             :aria-label="`Hapus Harga TP ${index + 1}`"
             @click="removeTakeProfit(index)"
           >
@@ -273,7 +273,7 @@ function removeTakeProfit(index: number) {
       <button
         v-if="form.takeProfits.length < SPOT_MAX_LEVELS"
         type="button"
-        class="mt-3 min-h-11 rounded-md border border-white/15 px-4 text-sm hover:border-aksen hover:text-aksen"
+        class="mt-3 min-h-11 rounded-md border border-white/40 px-4 text-sm hover:border-aksen hover:text-aksen"
         @click="addTakeProfit"
       >
         Tambah level TP

@@ -83,7 +83,7 @@ function onInput(event: Event) {
 
     <div
       class="flex items-stretch rounded-md border bg-latar focus-within:ring-2 focus-within:ring-aksen/40"
-      :class="message ? 'border-rugi' : 'border-white/15 focus-within:border-aksen'"
+      :class="message ? 'border-rugi' : 'border-white/40 focus-within:border-aksen'"
     >
       <span v-if="prefix" class="flex items-center pl-3 text-sm text-teks/60">{{ prefix }}</span>
       <input
@@ -96,7 +96,7 @@ function onInput(event: Event) {
         :placeholder="placeholder"
         :aria-invalid="message !== ''"
         :aria-describedby="describedBy"
-        class="min-h-11 w-full min-w-0 bg-transparent px-3 text-base outline-none placeholder:text-teks/40"
+        class="min-h-11 w-full min-w-0 bg-transparent px-3 text-base outline-none placeholder:text-teks/60"
         @input="onInput"
         @blur="touched = true"
       />

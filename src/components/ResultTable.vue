@@ -24,6 +24,7 @@ defineProps<{ caption: string; columns: TableColumn[]; rows: Record<string, stri
             :class="[
               column.align === 'right' ? 'text-right' : 'text-left',
               index === 0 ? 'sticky left-0 z-10 border-r' : '',
+              column.emphasis ? 'text-aksen' : '',
             ]"
           >
             {{ column.label }}
@@ -43,7 +44,7 @@ defineProps<{ caption: string; columns: TableColumn[]; rows: Record<string, stri
             <td
               v-else
               class="whitespace-nowrap px-3 py-2"
-              :class="column.align === 'right' ? 'text-right' : 'text-left'"
+              :class="[column.align === 'right' ? 'text-right' : 'text-left', column.emphasis ? 'font-semibold text-aksen' : '']"
             >
               {{ row[column.key] }}
             </td>

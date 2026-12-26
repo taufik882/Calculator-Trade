@@ -159,4 +159,47 @@ export const fieldHelp: Record<string, FieldHelp> = {
     unit: 'Harga per koin dalam kuotasi terpilih.',
     example: '1',
   },
+    avgOldUnits: {
+    meaning: 'Jumlah unit yang sudah Anda miliki pada posisi lama: lot untuk saham, koin untuk crypto.',
+    unit: 'Lot (saham) atau koin (crypto).',
+    example: '50',
+  },
+  avgOldPrice: {
+    meaning: 'Harga rata-rata beli posisi lama sebelum fee, sesuai catatan di aplikasi broker atau exchange.',
+    unit: 'Harga per lembar atau per koin.',
+    example: '1500',
+  },
+  avgAddPrice: {
+    meaning: 'Harga yang Anda rencanakan untuk entry tambahan.',
+    unit: 'Harga per lembar atau per koin.',
+    example: '1400',
+  },
+  avgAddFunds: {
+    meaning: 'Dana yang dialokasikan untuk entry tambahan. Unit yang terbeli dibulatkan ke bawah ke kelipatan lot atau presisi koin.',
+    unit: 'Rupiah, atau USDT bila kuotasi USDT.',
+    example: '20000000',
+  },
+  avgAddUnits: {
+    meaning: 'Jumlah unit yang ingin ditambahkan langsung tanpa menghitung dari dana.',
+    unit: 'Lot (saham) atau koin (crypto).',
+    example: '100',
+  },
+    conviction: {
+    meaning:
+      'Skor keyakinan Anda pada level ini. Level dengan skor lebih tinggi mendapat bobot lebih besar pada Equal Risk PoV 1.',
+    unit: 'Bilangan bulat 1 sampai 10.',
+    example: '3',
+  },
+  customWeight: {
+    meaning:
+      'Persentase modal untuk level ini pada skenario Custom. Total seluruh level harus 100%. Kosongkan semua bila Custom tidak dipakai.',
+    unit: 'Persen.',
+    example: '25',
+  },
+  pricePrecision: {
+    meaning:
+      'Jumlah desimal untuk membulatkan harga grid PoV 2 pada crypto. Kosong berarti otomatis mengikuti desimal terbanyak pada harga entry.',
+    unit: 'Jumlah desimal, 0 sampai 18.',
+    example: '2',
+  },
 }

@@ -48,3 +48,20 @@
     font-weight: 600;
   }
 }
+
+:focus-visible {
+  outline: 2px solid var(--color-aksen);
+  outline-offset: 2px;
+}
+
+/* Gerak minimal bagi pengguna yang meminta (WCAG 2.3.3, PRD bagian 10). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

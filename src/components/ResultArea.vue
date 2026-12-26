@@ -24,7 +24,7 @@ defineSlots<{
     <div
       v-if="evaluation.status === 'empty'"
       role="status"
-      class="rounded-lg border border-dashed border-white/15 bg-permukaan p-6 text-sm text-teks/70"
+      class="rounded-lg border border-dashed border-white/40 bg-permukaan p-6 text-sm text-teks/70"
     >
       {{ emptyHint }}
     </div>

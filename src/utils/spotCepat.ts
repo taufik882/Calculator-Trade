@@ -154,7 +154,7 @@ export interface SpotCepatResult {
   plan: PlanResult
 }
 
-function tickIssue(field: string, label: string, text: string, value: Dec): ValidationIssue | null {
+export function tickIssue(field: string, label: string, text: string, value: Dec): ValidationIssue | null {
   if (!value.gt(0)) return null // sudah ditangani aturan "lebih besar dari 0"
   if (!value.isInteger()) {
     const trimmed = text.trim()

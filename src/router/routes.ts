@@ -1,5 +1,4 @@
 import type { RouteRecordRaw } from 'vue-router'
-import PlaceholderPane from '@/components/PlaceholderPane.vue'
 
 /**
  * Definisi rute dipisah dari pembuatan router agar dapat diuji tanpa DOM.
@@ -21,13 +20,13 @@ export const routes: RouteRecordRaw[] = [
       {
         path: 'analisis',
         name: 'spot-analisis',
-        component: PlaceholderPane,
+        component: () => import('@/views/AnalysisView.vue'),
         meta: { title: 'Spot Analisis', phase: 'Fase 6', profileScope: 'spot' },
       },
       {
         path: 'average',
         name: 'spot-average',
-        component: PlaceholderPane,
+        component: () => import('@/views/AverageView.vue'),
         meta: { title: 'Average Posisi', phase: 'Fase 5', profileScope: 'spot' },
       },
     ],

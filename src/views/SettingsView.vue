@@ -69,7 +69,7 @@ function remove(profile: Profile) {
           <h3 class="font-semibold">{{ group.title }}</h3>
           <button
             type="button"
-            class="min-h-11 rounded-md border border-white/15 px-4 text-sm hover:border-aksen hover:text-aksen"
+            class="min-h-11 rounded-md border border-white/40 px-4 text-sm hover:border-aksen hover:text-aksen"
             @click="startAdd(group.type)"
           >
             {{ group.addLabel }}
@@ -98,7 +98,7 @@ function remove(profile: Profile) {
               <div class="flex gap-2">
                 <button
                   type="button"
-                  class="min-h-11 rounded-md border border-white/15 px-4 text-sm hover:border-aksen hover:text-aksen"
+                  class="min-h-11 rounded-md border border-white/40 px-4 text-sm hover:border-aksen hover:text-aksen"
                   :aria-label="`Ubah ${profile.name}`"
                   @click="startEdit(profile)"
                 >
@@ -106,7 +106,7 @@ function remove(profile: Profile) {
                 </button>
                 <button
                   type="button"
-                  class="min-h-11 rounded-md border border-white/15 px-4 text-sm hover:border-rugi hover:text-rugi"
+                  class="min-h-11 rounded-md border border-white/40 px-4 text-sm hover:border-rugi hover:text-rugi"
                   :aria-label="`Hapus ${profile.name}`"
                   @click="confirmingId = profile.id"
                 >
@@ -130,7 +130,7 @@ function remove(profile: Profile) {
               </button>
               <button
                 type="button"
-                class="min-h-11 rounded-md border border-white/15 px-4"
+                class="min-h-11 rounded-md border border-white/40 px-4"
                 @click="confirmingId = null"
               >
                 Batal

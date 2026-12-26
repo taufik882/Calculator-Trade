@@ -57,7 +57,7 @@ onBeforeUnmount(removeListeners)
     :id="`${uid}-panel`"
     :data-info="uid"
     role="note"
-    class="absolute inset-x-0 top-full z-20 mt-1 rounded-md border border-white/15 bg-permukaan p-3 text-sm shadow-lg"
+    class="absolute inset-x-0 top-full z-20 mt-1 rounded-md border border-white/40 bg-permukaan p-3 text-sm shadow-lg"
   >
     <p>{{ help.meaning }}</p>
     <p v-if="help.unit" class="mt-2 text-teks/70">

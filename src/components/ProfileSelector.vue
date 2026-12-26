@@ -30,7 +30,7 @@ function onChange(event: Event) {
       v-if="profiles.length > 0"
       :value="activeId"
       :aria-label="label"
-      class="min-h-11 max-w-44 truncate rounded-md border border-white/15 bg-latar px-3 text-sm outline-none focus:border-aksen"
+      class="min-h-11 max-w-44 truncate rounded-md border border-white/40 bg-latar px-3 text-sm outline-none focus:border-aksen"
       @change="onChange"
     >
       <option value="">Tanpa profil</option>

@@ -34,8 +34,8 @@ function onInput(event: Event) {
       :placeholder="placeholder"
       :aria-invalid="!!error"
       :aria-describedby="error ? messageId : undefined"
-      class="mt-1 min-h-11 w-full rounded-md border bg-latar px-3 text-base outline-none placeholder:text-teks/40 focus:ring-2 focus:ring-aksen/40"
-      :class="error ? 'border-rugi' : 'border-white/15 focus:border-aksen'"
+      class="mt-1 min-h-11 w-full rounded-md border bg-latar px-3 text-base outline-none placeholder:text-teks/60 focus:ring-2 focus:ring-aksen/40"
+      :class="error ? 'border-rugi' : 'border-white/40 focus:border-aksen'"
       @input="onInput"
     />
     <FieldError v-if="error" :id="messageId" :message="error" />

@@ -231,7 +231,7 @@ function onSubmit() {
       </button>
       <button
         type="button"
-        class="min-h-11 rounded-md border border-white/15 px-5 text-sm hover:border-aksen hover:text-aksen"
+        class="min-h-11 rounded-md border border-white/40 px-5 text-sm hover:border-aksen hover:text-aksen"
         @click="emit('cancel')"
       >
         Batal
